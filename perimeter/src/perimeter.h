@@ -4,7 +4,9 @@ extern int NumNodes;
 #define chatting      printf
 #endif
 
+#ifndef NULL
 #define NULL 0
+#endif
 
 #ifndef TORONTO
 #include <cm/cmmd.h>

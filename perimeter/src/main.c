@@ -185,6 +185,7 @@ int perimeter(QuadTree tree, int size)
 
 extern int dealwithargs(int argc, char * argv[]);
 
+#ifndef CHERID_STUDY
 int main(int argc, char *argv[])
 {
   QuadTree tree;
@@ -256,3 +257,5 @@ int main(int argc, char *argv[])
 
 
 
+
+#endif /* CHERID_STUDY */
